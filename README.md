@@ -4,8 +4,6 @@
   <img src="https://github.com/user-attachments/assets/a41c0f7a-f4cb-458e-b14c-e167ac322175" width="700"/>
 </p>
 
-# Hotel Booking Cancellation Analysis
-
 ## Objective 🎯
 
 This project was developed to analyze hotel booking cancellations and identify behavioral patterns related to customer cancellations.  
